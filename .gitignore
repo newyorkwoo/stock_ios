@@ -1,0 +1,26 @@
+# 日誌文件
+*.log
+*.txt
+
+# Vite 構建緩存
+.vite/
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~

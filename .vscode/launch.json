@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "🔴 啟動專案（會自動更新數據）",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "start"],
+      "cwd": "${workspaceFolder}/stock-frontend",
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "presentation": {
+        "hidden": false,
+        "group": "",
+        "order": 1
+      },
+      "preLaunchTask": "提醒：第一件事更新數據"
+    }
+  ],
+  "compounds": []
+}

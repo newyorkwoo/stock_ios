@@ -1,0 +1,24 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cd stock-frontend && npm install -D tailwindcss postcss autoprefixer && npx tailwindcss init -p$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd /Users/steven/Documents/stock/stock-frontend && python3 << 'EOF'\nimport yfinance as yf\nfrom datetime import datetime\n\ncode = '6921'\nfor suffix in \\['\\.TW', '\\.TWO'\\]:\n    ticker = code \\+ suffix\n    print\\(f'\\\\n嘗試: \\{ticker\\}'\\)\n    try:\n        stock = yf\\.Ticker\\(ticker\\)\n        hist = stock\\.history\\(start='2000-01-01', end=datetime\\.now\\(\\)\\.strftime\\('%Y-%m-%d'\\)\\)\n        print\\(f'  數據點數: \\{len\\(hist\\)\\}'\\)\n        if len\\(hist\\) > 0:\n            print\\(f'  日期範圍: \\{hist\\.index\\[0\\]\\.strftime\\(\"%Y-%m-%d\"\\)\\} ~ \\{hist\\.index\\[-1\\]\\.strftime\\(\"%Y-%m-%d\"\\)\\}'\\)\n            info = stock\\.info\n            print\\(f'  股票名稱: \\{info\\.get\\(\"longName\"\\) or info\\.get\\(\"shortName\", \"N/A\"\\)\\}'\\)\n    except Exception as e:\n        print\\(f'  錯誤: \\{str\\(e\\)\\[:100\\]\\}'\\)\nEOF\n$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd /Users/steven/Documents/stock/stock-frontend && python3 << 'EOF'\nimport yfinance as yf\nimport json\nfrom datetime import datetime\n\n# 下載 6921\ncode = '6921'\nticker = '6921\\.TW'\nprint\\(f'下載 \\{ticker\\}\\.\\.\\.'\\)\n\nstock = yf\\.Ticker\\(ticker\\)\nhist = stock\\.history\\(start='2000-01-01', end=datetime\\.now\\(\\)\\.strftime\\('%Y-%m-%d'\\)\\)\n\nif len\\(hist\\) > 30:  # 至少 30 天數據\n    data = \\[\\]\n    for date, row in hist\\.iterrows\\(\\):\n        data\\.append\\(\\{\n            'date': date\\.strftime\\('%Y-%m-%d'\\),\n            'open': float\\(row\\['Open'\\]\\),\n            'high': float\\(row\\['High'\\]\\),\n            'low': float\\(row\\['Low'\\]\\),\n            'close': float\\(row\\['Close'\\]\\),\n            'volume': int\\(row\\['Volume'\\]\\)\n        \\}\\)\n    \n    # 讀取現有數據\n    with open\\('public/stock_history_full\\.json', 'r', encoding='utf-8'\\) as f:\n        history = json\\.load\\(f\\)\n    \n    # 添加新數據\n    history\\[code\\] = data\n    \n    # 保存\n    with open\\('public/stock_history_full\\.json', 'w', encoding='utf-8'\\) as f:\n        json\\.dump\\(history, f, ensure_ascii=False, indent=2\\)\n    \n    # 更新名稱\n    with open\\('public/stock_names\\.json', 'r', encoding='utf-8'\\) as f:\n        names = json\\.load\\(f\\)\n    \n    info = stock\\.info\n    name = info\\.get\\('longName'\\) or info\\.get\\('shortName', ''\\)\n    names\\[code\\] = name\n    \n    with open\\('public/stock_names\\.json', 'w', encoding='utf-8'\\) as f:\n        json\\.dump\\(names, f, ensure_ascii=False, indent=2\\)\n    \n    print\\(f'✓ 成功下載 \\{code\\} \\(\\{name\\}\\): \\{len\\(data\\)\\} 天'\\)\nelse:\n    print\\(f'✗ \\{code\\} 數據不足 \\(只有 \\{len\\(hist\\)\\} 天\\)'\\)\n\nprint\\(f'\\\\n總計: \\{len\\(history\\)\\} 支股票'\\)\nEOF\n$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "npm run build": true,
+        "docker-compose": true,
+        "docker ps": true,
+        "docker compose": true,
+        "/^python3 scripts/force_update_all\\.py$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
