@@ -1,0 +1,39 @@
+name: TWStock
+options:
+  bundleIdPrefix: com.twstock
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "15.0"
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    TARGETED_DEVICE_FAMILY: "1"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    DEVELOPMENT_TEAM: ""
+
+targets:
+  TWStock:
+    type: application
+    platform: iOS
+    sources:
+      - path: TWStock
+        excludes:
+          - "Resources/taiex_data.json"
+          - "Resources/stock_names.json"
+    resources:
+      - path: TWStock/Resources/Assets.xcassets
+      - path: TWStock/Resources/taiex_data.json
+      - path: TWStock/Resources/stock_names.json
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.twstock.app
+        INFOPLIST_FILE: TWStock/Info.plist
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        CODE_SIGN_STYLE: Automatic
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: false
+    info:
+      path: TWStock/Info.plist

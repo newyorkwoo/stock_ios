@@ -1,0 +1,397 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		247717075CB899AAD9736759 /* TWSEService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9810A13D5D4D09B3AEF200B5 /* TWSEService.swift */; };
+		2C7A0B39C5CCB90A494C3776 /* CandlestickChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 898C1EE7E8E077E97B506CE3 /* CandlestickChartView.swift */; };
+		6CAFA22021C1D291F198FACE /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA363C95A61AB0AA0155EDC /* MainView.swift */; };
+		6D27AD76D5161582E38B2EA4 /* BlackPeriodDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95A336DA8CF46CD8E52324BE /* BlackPeriodDetector.swift */; };
+		6E05880B7C83D7329E00B146 /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF62C077ACC9AD4E66DBFA47 /* DataStore.swift */; };
+		70509260E9883ACFE54C5764 /* TWStockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4AC42B4B5428AB8A1038C86 /* TWStockApp.swift */; };
+		72B50947FB03A0195A67B411 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E562B554182CBBA057A5AED8 /* Assets.xcassets */; };
+		9CEF94764CA7A37FCDB97722 /* StockModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C85F9EB84C9B6EE888EC0F1 /* StockModels.swift */; };
+		D5DFAA5D64B7C77E6145A985 /* StockViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F09D63E90FB1F4979481376 /* StockViewModel.swift */; };
+		F243E92C0A4FDEC0685D4671 /* CorrelationResultRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6251C8E13A74142B617084B3 /* CorrelationResultRow.swift */; };
+		FBF101E0989E17BA08A3B9C3 /* CorrelationCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4396891ACADE2FC8DA7DBFC2 /* CorrelationCalculator.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0F09D63E90FB1F4979481376 /* StockViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockViewModel.swift; sourceTree = "<group>"; };
+		1C85F9EB84C9B6EE888EC0F1 /* StockModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockModels.swift; sourceTree = "<group>"; };
+		4396891ACADE2FC8DA7DBFC2 /* CorrelationCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CorrelationCalculator.swift; sourceTree = "<group>"; };
+		44D392AB1AB53AFEBB22B8AA /* TWStock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TWStock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6251C8E13A74142B617084B3 /* CorrelationResultRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CorrelationResultRow.swift; sourceTree = "<group>"; };
+		898C1EE7E8E077E97B506CE3 /* CandlestickChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CandlestickChartView.swift; sourceTree = "<group>"; };
+		95A336DA8CF46CD8E52324BE /* BlackPeriodDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlackPeriodDetector.swift; sourceTree = "<group>"; };
+		9810A13D5D4D09B3AEF200B5 /* TWSEService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TWSEService.swift; sourceTree = "<group>"; };
+		A269A25E9637B4FB297045E9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B4AC42B4B5428AB8A1038C86 /* TWStockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TWStockApp.swift; sourceTree = "<group>"; };
+		BCA363C95A61AB0AA0155EDC /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		E562B554182CBBA057A5AED8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FF62C077ACC9AD4E66DBFA47 /* DataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4DD470AF08491CD998384E9C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				95A336DA8CF46CD8E52324BE /* BlackPeriodDetector.swift */,
+				1C85F9EB84C9B6EE888EC0F1 /* StockModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		5149BDC0573717632D29D3C0 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				898C1EE7E8E077E97B506CE3 /* CandlestickChartView.swift */,
+				6251C8E13A74142B617084B3 /* CorrelationResultRow.swift */,
+				BCA363C95A61AB0AA0155EDC /* MainView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5B843CD7698F72DFEC8600D9 /* TWStock */ = {
+			isa = PBXGroup;
+			children = (
+				A269A25E9637B4FB297045E9 /* Info.plist */,
+				6608ED09EE637021054BEDFE /* App */,
+				4DD470AF08491CD998384E9C /* Models */,
+				748128056990214AE92D1FE0 /* Resources */,
+				923CE1FB5F1FA66132DE45E7 /* Services */,
+				9DC66C05DBE24911384AE04D /* ViewModels */,
+				5149BDC0573717632D29D3C0 /* Views */,
+			);
+			path = TWStock;
+			sourceTree = "<group>";
+		};
+		6608ED09EE637021054BEDFE /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B4AC42B4B5428AB8A1038C86 /* TWStockApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		66BDF9D5295CB2B4098A635A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				44D392AB1AB53AFEBB22B8AA /* TWStock.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		748128056990214AE92D1FE0 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E562B554182CBBA057A5AED8 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		923CE1FB5F1FA66132DE45E7 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				4396891ACADE2FC8DA7DBFC2 /* CorrelationCalculator.swift */,
+				FF62C077ACC9AD4E66DBFA47 /* DataStore.swift */,
+				9810A13D5D4D09B3AEF200B5 /* TWSEService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		9DC66C05DBE24911384AE04D /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				0F09D63E90FB1F4979481376 /* StockViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		F2FD0231BD37B773290EC9AB = {
+			isa = PBXGroup;
+			children = (
+				5B843CD7698F72DFEC8600D9 /* TWStock */,
+				66BDF9D5295CB2B4098A635A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		310E698805804BF1AF602DB4 /* TWStock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF17294A828E573858AECD7D /* Build configuration list for PBXNativeTarget "TWStock" */;
+			buildPhases = (
+				1622CE55B2C6D6127EDC7B4E /* Sources */,
+				C6A5B51D845975990C81A696 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TWStock;
+			packageProductDependencies = (
+			);
+			productName = TWStock;
+			productReference = 44D392AB1AB53AFEBB22B8AA /* TWStock.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D2662FB67B3C60967987EDBA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					310E698805804BF1AF602DB4 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = FF4639EB358419D127B78B4D /* Build configuration list for PBXProject "TWStock" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F2FD0231BD37B773290EC9AB;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				310E698805804BF1AF602DB4 /* TWStock */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C6A5B51D845975990C81A696 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				72B50947FB03A0195A67B411 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1622CE55B2C6D6127EDC7B4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D27AD76D5161582E38B2EA4 /* BlackPeriodDetector.swift in Sources */,
+				2C7A0B39C5CCB90A494C3776 /* CandlestickChartView.swift in Sources */,
+				FBF101E0989E17BA08A3B9C3 /* CorrelationCalculator.swift in Sources */,
+				F243E92C0A4FDEC0685D4671 /* CorrelationResultRow.swift in Sources */,
+				6E05880B7C83D7329E00B146 /* DataStore.swift in Sources */,
+				6CAFA22021C1D291F198FACE /* MainView.swift in Sources */,
+				9CEF94764CA7A37FCDB97722 /* StockModels.swift in Sources */,
+				D5DFAA5D64B7C77E6145A985 /* StockViewModel.swift in Sources */,
+				247717075CB899AAD9736759 /* TWSEService.swift in Sources */,
+				70509260E9883ACFE54C5764 /* TWStockApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		662F3EC079DBF3D773A74D04 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9K7YW349U4;
+				INFOPLIST_FILE = TWStock/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.twstock.app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A87480E15D66A4721E5363BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E71A38F7F7803335543DB0E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9K7YW349U4;
+				INFOPLIST_FILE = TWStock/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.twstock.app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EA21DEB2954666EAA9884D0E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AF17294A828E573858AECD7D /* Build configuration list for PBXNativeTarget "TWStock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				662F3EC079DBF3D773A74D04 /* Debug */,
+				E71A38F7F7803335543DB0E7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FF4639EB358419D127B78B4D /* Build configuration list for PBXProject "TWStock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA21DEB2954666EAA9884D0E /* Debug */,
+				A87480E15D66A4721E5363BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D2662FB67B3C60967987EDBA /* Project object */;
+}
